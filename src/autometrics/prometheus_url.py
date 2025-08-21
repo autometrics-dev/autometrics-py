@@ -19,7 +19,6 @@ class Generator:
     def __init__(
         self, function_name: str, module_name: str, base_url: Optional[str] = None
     ):
-        load_dotenv()
         self.function_name = function_name
         self.module_name = module_name
 
