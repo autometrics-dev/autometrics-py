@@ -28,6 +28,7 @@ packages = [{ include = "autometrics", from = "src" }]
 # The prometheus exporter is pinned to a beta version because of how opentelemetry-python has been releasing it.
 # Technically, the version 1.12.0rc1 is the "latest" on pypi, but it's not the latest release.
 # 0.41b0 includes the fix for exporting gauge values (previously they were always turned into counters).
+fastapi = { version = "^0.103.1", optional = true }
 opentelemetry-exporter-prometheus = "0.41b0"
 opentelemetry-exporter-otlp-proto-http = { version = "^1.20.0", optional = true }
 opentelemetry-exporter-otlp-proto-grpc = { version = "^1.20.0", optional = true }
@@ -41,6 +42,7 @@ typing-extensions = "^4.5.0"
 [tool.poetry.extras]
 exporter-otlp-proto-http = ["opentelemetry-exporter-otlp-proto-http"]
 exporter-otlp-proto-grpc = ["opentelemetry-exporter-otlp-proto-grpc"]
+fastapi = ["fastapi"]
 
 [tool.poetry.group.dev]
 optional = true
